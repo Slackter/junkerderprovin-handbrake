@@ -32,8 +32,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Run shellcheck
         run: |
-          sudo apt-get update
-          sudo apt-get install -y shellcheck
+          shellcheck --version | head -n 2
           # No --shell override: the shebangs decide, and the with-contenv
           # scripts carry a "shellcheck shell=bash" directive.
           SCRIPTS=$(find rootfs -type f \( -name '*.sh' -o -name 'run' -o -name 'autostart' \))
@@ -79,17 +78,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Validate XML files
+        # The CA template lives in unraid-apps; this validates any XML added
+        # here. Python's parser is on the runner already, so no apt mirror is
+        # needed.
         run: |
-          sudo apt-get update
-          sudo apt-get install -y libxml2-utils
-          found=0
-          for f in $(find . -name '*.xml' -not -path './.git/*'); do
-            echo "Checking $f"
-            xmllint --noout "$f"
-            found=1
-          done
-          [ "$found" -eq 0 ] && echo "No XML files in this repo, nothing to validate."
-          exit 0
+          find . -name '*.xml' -not -path './.git/*' -print \
+            -exec python3 -c 'import sys, xml.dom.minidom; [xml.dom.minidom.parse(f) for f in sys.argv[1:]]' {} +
 
   line-endings:
     name: Line endings (rootfs must be LF)
