@@ -149,7 +149,7 @@ n/a: no automated conversion to accelerate or configure.
 | Conversion hooks | ✅ | ✅ | ❌ |
 | Staging on a separate disk | ✅ | ❌ | n/a |
 | Shared-watch-folder locking | ✅ | ✅ | n/a |
-| CJK fonts | ✅ | opt-in (`ENABLE_CJK_FONT=1`) | ❓ Not listed in the image's docs. |
+| CJK fonts | ✅ | opt-in (`ENABLE_CJK_FONT=1`) | ✅ |
 | Multi-arch | ✅ | ✅ | ❌ amd64 only |
 | Direct VNC client | ❌ | ✅ | ❌ |
 

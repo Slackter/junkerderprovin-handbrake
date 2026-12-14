@@ -187,10 +187,7 @@
           "text": "opt-in",
           "md": "opt-in (`ENABLE_CJK_FONT=1`)"
         },
-        {
-          "mark": "unknown",
-          "note": "Not listed in the image's docs."
-        }
+        "yes"
       ]
     },
     {
