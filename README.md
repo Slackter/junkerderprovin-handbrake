@@ -141,15 +141,15 @@ n/a: no automated conversion to accelerate or configure.
 | NVIDIA NVENC encoding | ✅ | ❌ [(#49)](https://github.com/jlesage/docker-handbrake/issues/49) | n/a |
 | Intel Quick Sync (QSV) encoding | ✅ | ⚠️ [(#459)](https://github.com/jlesage/docker-handbrake/issues/459) | n/a |
 | AMD VCE encoding | ⚠️ unverified | ❌ [(#441)](https://github.com/jlesage/docker-handbrake/issues/441) | n/a |
-| Dark mode default | ✅ | opt-in (`DARK_MODE=1`) | ❓ |
+| Dark mode default | ✅ | opt-in (`DARK_MODE=1`) | ❓ Only the web client's theme is documented, not the app's. |
 | Watch-folder conversion | ✅ | ✅ | ❌ |
-| Browser clipboard | ✅ | ⚠️ | ✅ |
+| Browser clipboard | ✅ | ⚠️ Syncs only in Chromium over HTTPS, otherwise a side panel box. | ✅ |
 | File upload via WebUI | ✅ | ❌ | ✅ |
 | Web file manager | ✅ | opt-in (`WEB_FILE_MANAGER=1`) | ❌ |
 | Conversion hooks | ✅ | ✅ | ❌ |
 | Staging on a separate disk | ✅ | ❌ | n/a |
 | Shared-watch-folder locking | ✅ | ✅ | n/a |
-| CJK fonts | ✅ | opt-in (`ENABLE_CJK_FONT=1`) | ❓ |
+| CJK fonts | ✅ | opt-in (`ENABLE_CJK_FONT=1`) | ❓ Not listed in the image's docs. |
 | Multi-arch | ✅ | ✅ | ❌ amd64 only |
 | Direct VNC client | ❌ | ✅ | ❌ |
 

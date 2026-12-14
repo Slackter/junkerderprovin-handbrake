@@ -107,7 +107,10 @@
           "text": "opt-in",
           "md": "opt-in (`DARK_MODE=1`)"
         },
-        "unknown"
+        {
+          "mark": "unknown",
+          "note": "Only the web client's theme is documented, not the app's."
+        }
       ]
     },
     {
@@ -122,7 +125,10 @@
       "label": "Browser clipboard",
       "values": [
         "yes",
-        "partly",
+        {
+          "mark": "partly",
+          "note": "Syncs only in Chromium over HTTPS, otherwise a side panel box."
+        },
         "yes"
       ]
     },
@@ -181,7 +187,10 @@
           "text": "opt-in",
           "md": "opt-in (`ENABLE_CJK_FONT=1`)"
         },
-        "unknown"
+        {
+          "mark": "unknown",
+          "note": "Not listed in the image's docs."
+        }
       ]
     },
     {
