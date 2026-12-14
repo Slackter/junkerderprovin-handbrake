@@ -126,6 +126,14 @@ still uses by default. A strong, actively developed GUI, but no automated
 conversion of any kind, so it does not compete on the feature this image is
 built around.
 
+<!-- comparison-table: written by .github/assets/gen-comparison-table.mjs -->
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/handbrake/main/.github/assets/comparison/comparison-dark.svg"><img src="https://raw.githubusercontent.com/junkerderprovinz/handbrake/main/.github/assets/comparison/comparison.svg" alt="This HandBrake image next to jlesage/handbrake and linuxserver/handbrake: NVIDIA, Intel and AMD hardware encoding, watch-folder conversion with hooks and staging, browser clipboard, upload and a web file manager." width="100%"></picture></p>
+
+n/a: no automated conversion to accelerate or configure.
+
+<details>
+<summary>The table as text</summary>
+
 | | **This image** | jlesage/handbrake | linuxserver/handbrake |
 |---|:---:|:---:|:---:|
 | Web stack | Selkies (X11) | noVNC | Selkies (Wayland) |
@@ -145,7 +153,10 @@ built around.
 | Multi-arch | ✅ | ✅ | ❌ amd64 only |
 | Direct VNC client | ❌ | ✅ | ❌ |
 
-✅ works · ❌ doesn't · ⚠️ present but limited · ❓ undocumented · n/a no automated conversion to accelerate/configure
+✅ works · ⚠️ present but limited · ❌ doesn't · ❓ undocumented.
+
+</details>
+<!-- /comparison-table -->
 
 <br>
 

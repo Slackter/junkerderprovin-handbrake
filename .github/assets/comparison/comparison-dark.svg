@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="658" viewBox="0 0 830 658" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+  <defs><g id="yes"><path d="M-6.5 0.5l4.2 4.2 8.8-9" fill="none" stroke="#3fb950" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g><g id="partly"><path d="M0-7.4L7.8 6.2H-7.8Z" fill="#d29922" stroke="#d29922" stroke-width="2.2" stroke-linejoin="round"/><rect x="-1.1" y="-3.2" width="2.2" height="5.2" rx="1.1" fill="#0d1117"/><circle cy="4.1" r="1.25" fill="#0d1117"/></g><g id="no"><path d="M-5.2-5.2L5.2 5.2M5.2-5.2L-5.2 5.2" stroke="#f85149" stroke-width="2.6" stroke-linecap="round"/></g><g id="unknown"><circle r="7.6" fill="none" stroke="#9198a1" stroke-width="1.6"/><path d="M-2.5-2.2a2.6 2.6 0 1 1 3.6 2.4c-.8.35-1.1.85-1.1 1.6v.3" fill="none" stroke="#9198a1" stroke-width="1.7" stroke-linecap="round"/><circle cy="4" r="1.1" fill="#9198a1"/></g><g id="yes-on"><path d="M-6.5 0.5l4.2 4.2 8.8-9" fill="none" stroke="#1a7f37" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g><g id="partly-on"><path d="M0-7.4L7.8 6.2H-7.8Z" fill="#bf8700" stroke="#bf8700" stroke-width="2.2" stroke-linejoin="round"/><rect x="-1.1" y="-3.2" width="2.2" height="5.2" rx="1.1" fill="#FFE600"/><circle cy="4.1" r="1.25" fill="#FFE600"/></g><g id="no-on"><path d="M-5.2-5.2L5.2 5.2M5.2-5.2L-5.2 5.2" stroke="#cf222e" stroke-width="2.6" stroke-linecap="round"/></g><g id="unknown-on"><circle r="7.6" fill="none" stroke="#59636e" stroke-width="1.6"/><path d="M-2.5-2.2a2.6 2.6 0 1 1 3.6 2.4c-.8.35-1.1.85-1.1 1.6v.3" fill="none" stroke="#59636e" stroke-width="1.7" stroke-linecap="round"/><circle cy="4" r="1.1" fill="#59636e"/></g></defs>
+  <rect x="0" y="140" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <rect x="0" y="208" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <rect x="0" y="276" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <rect x="0" y="344" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <rect x="0" y="412" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <rect x="0" y="480" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <rect x="0" y="548" width="785.34" height="34" rx="6" fill="#151b23"/>
+  <clipPath id="pillar-lit"><polygon points="-232.22,-268.45 1060.67,-268.45 -232.22,1024.45"/></clipPath>
+  <rect x="347" y="131" width="142.45" height="504" rx="14" fill="#1c222b"/>
+  <rect x="343" y="126" width="142.45" height="504" rx="14" fill="#E9CF00"/>
+  <rect x="343" y="126" width="142.45" height="504" rx="14" fill="#FFE600" clip-path="url(#pillar-lit)"/>
+  <circle cx="404.22" cy="623" r="2.2" fill="#8a7a00"/>
+  <circle cx="414.22" cy="623" r="2.2" fill="#8a7a00"/>
+  <circle cx="424.22" cy="623" r="2.2" fill="#8a7a00"/>
+  <text transform="translate(416.22 120) rotate(-45)" font-size="14" font-weight="600" fill="#ffffff">This image</text>
+  <text transform="translate(564.67 120) rotate(-45)" font-size="14" fill="#ffffff">jlesage/handbrake</text>
+  <text transform="translate(713.12 120) rotate(-45)" font-size="14" fill="#ffffff">linuxserver/handbrake</text>
+  <rect x="0" y="134" width="785.34" height="2" rx="1" fill="#ffffff"/>
+  <text transform="translate(10 161.4)" font-size="15" fill="#ffffff">NVIDIA NVENC encoding</text>
+  <use href="#yes-on" x="414.22" y="157"/>
+  <use href="#no" x="562.67" y="157"/>
+  <text x="711.12" y="161.48" text-anchor="middle" font-size="13" fill="#9198a1">n/a</text>
+  <text transform="translate(10 195.4)" font-size="15" fill="#ffffff">Intel Quick Sync (QSV) encoding</text>
+  <use href="#yes-on" x="414.22" y="191"/>
+  <use href="#partly" x="562.67" y="191"/>
+  <text x="711.12" y="195.48" text-anchor="middle" font-size="13" fill="#9198a1">n/a</text>
+  <text transform="translate(10 229.4)" font-size="15" fill="#ffffff">AMD VCE encoding</text>
+  <use href="#partly-on" x="414.22" y="225"/>
+  <use href="#no" x="562.67" y="225"/>
+  <text x="711.12" y="229.48" text-anchor="middle" font-size="13" fill="#9198a1">n/a</text>
+  <text transform="translate(10 263.4)" font-size="15" fill="#ffffff">Dark mode default</text>
+  <use href="#yes-on" x="414.22" y="259"/>
+  <text x="562.67" y="263.48" text-anchor="middle" font-size="13" fill="#9198a1">opt-in</text>
+  <use href="#unknown" x="711.12" y="259"/>
+  <text transform="translate(10 297.4)" font-size="15" fill="#ffffff">Watch-folder conversion</text>
+  <use href="#yes-on" x="414.22" y="293"/>
+  <use href="#yes" x="562.67" y="293"/>
+  <use href="#no" x="711.12" y="293"/>
+  <text transform="translate(10 331.4)" font-size="15" fill="#ffffff">Browser clipboard</text>
+  <use href="#yes-on" x="414.22" y="327"/>
+  <use href="#partly" x="562.67" y="327"/>
+  <use href="#yes" x="711.12" y="327"/>
+  <text transform="translate(10 365.4)" font-size="15" fill="#ffffff">File upload via WebUI</text>
+  <use href="#yes-on" x="414.22" y="361"/>
+  <use href="#no" x="562.67" y="361"/>
+  <use href="#yes" x="711.12" y="361"/>
+  <text transform="translate(10 399.4)" font-size="15" fill="#ffffff">Web file manager</text>
+  <use href="#yes-on" x="414.22" y="395"/>
+  <text x="562.67" y="399.48" text-anchor="middle" font-size="13" fill="#9198a1">opt-in</text>
+  <use href="#no" x="711.12" y="395"/>
+  <text transform="translate(10 433.4)" font-size="15" fill="#ffffff">Conversion hooks</text>
+  <use href="#yes-on" x="414.22" y="429"/>
+  <use href="#yes" x="562.67" y="429"/>
+  <use href="#no" x="711.12" y="429"/>
+  <text transform="translate(10 467.4)" font-size="15" fill="#ffffff">Staging on a separate disk</text>
+  <use href="#yes-on" x="414.22" y="463"/>
+  <use href="#no" x="562.67" y="463"/>
+  <text x="711.12" y="467.48" text-anchor="middle" font-size="13" fill="#9198a1">n/a</text>
+  <text transform="translate(10 501.4)" font-size="15" fill="#ffffff">Shared-watch-folder locking</text>
+  <use href="#yes-on" x="414.22" y="497"/>
+  <use href="#yes" x="562.67" y="497"/>
+  <text x="711.12" y="501.48" text-anchor="middle" font-size="13" fill="#9198a1">n/a</text>
+  <text transform="translate(10 535.4)" font-size="15" fill="#ffffff">CJK fonts</text>
+  <use href="#yes-on" x="414.22" y="531"/>
+  <text x="562.67" y="535.48" text-anchor="middle" font-size="13" fill="#9198a1">opt-in</text>
+  <use href="#unknown" x="711.12" y="531"/>
+  <text transform="translate(10 569.4)" font-size="15" fill="#ffffff">Multi-arch</text>
+  <use href="#yes-on" x="414.22" y="565"/>
+  <use href="#yes" x="562.67" y="565"/>
+  <use href="#no" x="711.12" y="565"/>
+  <text transform="translate(10 603.4)" font-size="15" fill="#ffffff">Direct VNC client</text>
+  <use href="#no-on" x="414.22" y="599"/>
+  <use href="#yes" x="562.67" y="599"/>
+  <use href="#no" x="711.12" y="599"/>
+  <use href="#yes" transform="translate(18 645) scale(0.85)"/>
+  <text transform="translate(32 650)" font-size="14" fill="#ffffff">works</text>
+  <use href="#no" transform="translate(105.02 645) scale(0.85)"/>
+  <text transform="translate(119.02 650)" font-size="14" fill="#ffffff">doesn't</text>
+  <use href="#unknown" transform="translate(201.35 645) scale(0.85)"/>
+  <text transform="translate(215.35 650)" font-size="14" fill="#ffffff">undocumented</text>
+  <use href="#partly" transform="translate(352.34 645) scale(0.85)"/>
+  <text transform="translate(366.34 650)" font-size="14" fill="#ffffff">present but limited</text>
+</svg>

@@ -1,0 +1,208 @@
+{
+  "repo": "junkerderprovinz/handbrake",
+  "alt": "This HandBrake image next to jlesage/handbrake and linuxserver/handbrake: NVIDIA, Intel and AMD hardware encoding, watch-folder conversion with hooks and staging, browser clipboard, upload and a web file manager.",
+  "note": "n/a: no automated conversion to accelerate or configure.",
+  "legend": {
+    "yes": "works",
+    "partly": "present but limited",
+    "no": "doesn't",
+    "unknown": "undocumented"
+  },
+  "programs": [
+    {
+      "name": "This image",
+      "self": true
+    },
+    {
+      "name": "jlesage/handbrake"
+    },
+    {
+      "name": "linuxserver/handbrake"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Web stack",
+      "values": [
+        {
+          "text": "Selkies",
+          "md": "Selkies (X11)"
+        },
+        {
+          "text": "noVNC"
+        },
+        {
+          "text": "Selkies",
+          "md": "Selkies (Wayland)"
+        }
+      ]
+    },
+    {
+      "label": "Base",
+      "values": [
+        {
+          "text": "Ubuntu",
+          "md": "Ubuntu (glibc)"
+        },
+        {
+          "text": "Alpine",
+          "md": "Alpine (musl)"
+        },
+        {
+          "text": "Arch Linux"
+        }
+      ]
+    },
+    {
+      "label": "NVIDIA NVENC encoding",
+      "values": [
+        "yes",
+        {
+          "mark": "no",
+          "note": "#49",
+          "md": "[(#49)](https://github.com/jlesage/docker-handbrake/issues/49)"
+        },
+        {
+          "text": "n/a"
+        }
+      ]
+    },
+    {
+      "label": "Intel Quick Sync (QSV) encoding",
+      "values": [
+        "yes",
+        {
+          "mark": "partly",
+          "note": "#459",
+          "md": "[(#459)](https://github.com/jlesage/docker-handbrake/issues/459)"
+        },
+        {
+          "text": "n/a"
+        }
+      ]
+    },
+    {
+      "label": "AMD VCE encoding",
+      "values": [
+        {
+          "mark": "partly",
+          "note": "unverified",
+          "md": "unverified"
+        },
+        {
+          "mark": "no",
+          "note": "#441",
+          "md": "[(#441)](https://github.com/jlesage/docker-handbrake/issues/441)"
+        },
+        {
+          "text": "n/a"
+        }
+      ]
+    },
+    {
+      "label": "Dark mode default",
+      "values": [
+        "yes",
+        {
+          "text": "opt-in",
+          "md": "opt-in (`DARK_MODE=1`)"
+        },
+        "unknown"
+      ]
+    },
+    {
+      "label": "Watch-folder conversion",
+      "values": [
+        "yes",
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "label": "Browser clipboard",
+      "values": [
+        "yes",
+        "partly",
+        "yes"
+      ]
+    },
+    {
+      "label": "File upload via WebUI",
+      "values": [
+        "yes",
+        "no",
+        "yes"
+      ]
+    },
+    {
+      "label": "Web file manager",
+      "values": [
+        "yes",
+        {
+          "text": "opt-in",
+          "md": "opt-in (`WEB_FILE_MANAGER=1`)"
+        },
+        "no"
+      ]
+    },
+    {
+      "label": "Conversion hooks",
+      "values": [
+        "yes",
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "label": "Staging on a separate disk",
+      "values": [
+        "yes",
+        "no",
+        {
+          "text": "n/a"
+        }
+      ]
+    },
+    {
+      "label": "Shared-watch-folder locking",
+      "values": [
+        "yes",
+        "yes",
+        {
+          "text": "n/a"
+        }
+      ]
+    },
+    {
+      "label": "CJK fonts",
+      "values": [
+        "yes",
+        {
+          "text": "opt-in",
+          "md": "opt-in (`ENABLE_CJK_FONT=1`)"
+        },
+        "unknown"
+      ]
+    },
+    {
+      "label": "Multi-arch",
+      "values": [
+        "yes",
+        "yes",
+        {
+          "mark": "no",
+          "note": "amd64 only",
+          "md": "amd64 only"
+        }
+      ]
+    },
+    {
+      "label": "Direct VNC client",
+      "values": [
+        "no",
+        "yes",
+        "no"
+      ]
+    }
+  ]
+}
